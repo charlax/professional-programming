@@ -2230,6 +2230,7 @@ How to test:
 - [Testing is not for beginners](https://www.calhoun.io/testing-is-not-for-beginners/): why learning to test is hard. This shouldn't demotivate you though!
 - [Arrange-act-assert: a pattern for writing good tests](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)
 - [Test smarter, not harder](https://lukeplant.me.uk/blog/posts/test-smarter-not-harder/)
+- [ISTQB software testing glossary](https://qa-ace.com/en/glossary), QA-ace: a free reference for test design terms, including equivalence partitioning and boundary value analysis.
 
 Test pyramid:
 
