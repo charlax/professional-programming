@@ -2245,6 +2245,7 @@ Test pyramid:
 - [Testing in the Twenties](https://www.tbray.org/ongoing/When/202x/2021/05/15/Testing-in-2021)
 - [Google Testing Blog: Test Sizes](https://testing.googleblog.com/2010/12/test-sizes.html)
 - [Pyramid or Crab? Find a testing strategy that fits](https://web.dev/articles/ta-strategies), web.dev
+- [Testing Pyramid: Layers, Examples and How to Use It](https://keploy.io/blog/community/testing-pyramid), Keploy
 
 End-to-end tests:
 
