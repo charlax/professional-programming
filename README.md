@@ -375,6 +375,7 @@ There are some free books available, including:
   - As models get better, some skills need to change or retire.
   - When an agent hits a broken flag, a wrong doc, or a silent error, it files a structured report called a papercut, and an owner gets it.
 - [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), Anthropic
+- [When an AI Agent Is Too Cheap to Meter, Measure What a Resolution Costs](https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/), James Verlander: cost per successful resolution as the shipping gate for agent features, with a worked model, three sensitivity cases, and a $4.20-vs-$3.50 human-baseline comparison.
 
 #### How AI works
 
