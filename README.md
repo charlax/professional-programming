@@ -2163,6 +2163,7 @@ Articles:
   - Performance efficiency
   - Cost optimization
   - Sustainability
+- [Domain-Driven Design in Go](https://sklinkert.github.io/go-ddd/), Simon Klinkert: free nine-chapter guide covering aggregates, value objects, CQRS, idempotent commands, and the transactional outbox pattern with a runnable Go [reference implementation](https://github.com/sklinkert/go-ddd).
 
 #### Microservices/splitting a monolith
 
