@@ -388,6 +388,7 @@ There are some free books available, including:
 
 - [Why I Think You Should Almost Never Use AI to Write Anything Substantive](https://erichgrunewald.substack.com/p/why-you-should-almost-never-use-ai)
 - [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement), Anthropic
+- [Five LoRA Fine-Tuning Pitfalls in Production (2026)](https://blog.lynxflow.co/en/posts/five-lora-finetuning-pitfalls-qwen3-qwen4-2026/) — Empirical post-mortem on template leaks, silent hybrid-architecture non-learning, and evaluation pitfalls when fine-tuning modern LLMs.
 
 ### Algorithm and data structures
 
