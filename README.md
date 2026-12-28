@@ -1095,6 +1095,7 @@ See also the Python-specific section in [charlax/python-education](https://githu
   - Lint and Scan Your Dockerfiles and Images (e.g. with `hadolint`)
   - Log to stdout or stderr
 - [Docker Containers Security](https://tbhaxor.com/docker-containers-security/)
+- [BuildKit in depth: Docker's build engine explained](https://depot.dev/blog/buildkit-in-depth), Kyle Galbraith: how a Dockerfile becomes a graph of build steps, and why that makes parallel builds and layer caching possible.
 
 ### Documentation
 
