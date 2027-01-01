@@ -2230,6 +2230,7 @@ How to test:
 - [Testing is not for beginners](https://www.calhoun.io/testing-is-not-for-beginners/): why learning to test is hard. This shouldn't demotivate you though!
 - [Arrange-act-assert: a pattern for writing good tests](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)
 - [Test smarter, not harder](https://lukeplant.me.uk/blog/posts/test-smarter-not-harder/)
+- [Mocks Aren't Stubs](https://martinfowler.com/articles/mocksArentStubs.html), Martin Fowler. A Java example shows how to test an order by checking the remaining stock or verifying calls to the warehouse.
 
 Test pyramid:
 
